@@ -1,6 +1,6 @@
 ## Assignments
 
-
+* [Assignment 1a](Assignment-1a)
 
 ## Resources
 
