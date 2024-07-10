@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 1a materials](../tree/main/00-intro).
-2. Complete the assignment as described on the [Session 1a page](../tree/main/00-intro) and post a link to your work below. (**_Due at midnight before next class_**)
+2. Complete the [assignment as described on the Session 1a page](../tree/main/00-intro#assignment-1a) and post a link to your work below. (**_Due at midnight before next class_**)
 
 ### Post your work
 
