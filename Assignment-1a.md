@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name -- [post title](post url)
 - Jack -- [my homework 1a](https://jackbdu.com)
+- Graham -- [my homework 1a](https://aninaninnannin.wordpress.com/2024/07/10/blog-intro/)
