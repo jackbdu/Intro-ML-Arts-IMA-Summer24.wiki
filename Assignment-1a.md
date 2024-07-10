@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 1a materials](https://github.com/jackbdu/Intro-ML-Arts-IMA-Summer24/tree/main/00_intro).
-2. Complete the [assignment as described on the Session 1a page](https://github.com/jackbdu/Intro-ML-Arts-IMA-Summer24/tree/main/00_intro) and post a link to your work below. (**_Due at midnight before next class_**)
+1. Review [Session 1a materials](../00-intro).
+2. Complete the [assignment as described on the Session 1a page](../00-intro#assignment-1a) and post a link to your work below. (**_Due at midnight before next class_**)
 
 ### Post your work
 
