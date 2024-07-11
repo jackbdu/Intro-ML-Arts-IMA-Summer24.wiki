@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Jack -- [my homework 1a](https://jackbdu.com)
 - Graham -- [my homework 1a](https://aninaninnannin.wordpress.com/2024/07/10/blog-intro/)
 - Demi -- [my homework 1a](https://wp.nyu.edu/tischschoolofthearts-machinelearningdemi/)
+- Nora -- [my homework 1a](https://github.com/Norahoo/ML-art-github-24/tree/main/blog1)
