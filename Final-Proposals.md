@@ -1,6 +1,6 @@
 ## Instructions
 
-1. Review the [Final Project Proposal Guidelines](../tree/main/08-final-proposals).
+1. Review the [Final Project Proposal Guidelines](../tree/main/08-final-project).
 2. Link to your blog post and slides.
 
 ## Post your work
