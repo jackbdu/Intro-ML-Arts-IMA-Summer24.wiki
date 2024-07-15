@@ -6,4 +6,4 @@
 ## Resources
 
 - [Documentation Blog Resources](Documentation-Blog-Resources)
-- [ml5.js Resources](ml5js-resources)
+- [ml5.js Resources](ml5.js-resources)
