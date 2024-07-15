@@ -3,7 +3,7 @@
 -   [ml5.js website](https://ml5js.org)
 -   [ml5.js glossary](https://docs.ml5js.org/#/learn/ml5-glossary)
 -   [ml5.js official examples](https://editor.p5js.org/ml5/sketches)
--   In order to use ml5.js 1.0, include this `<script>` tag in the index.html file of your p5.js project:
+-   In order to use ml5.js 1.0, include this `<script>` tag in the index.html file:
 
 ```javascript
 <script src="https://unpkg.com/ml5@1/dist/ml5.min.js"></script>
@@ -15,7 +15,7 @@
     -   If you would like to use a particular model, such as FeatureExtractor or StyleTransfer, which is currently only supported in older versions of ml5.js.
     -   If you encounter a code example or tutorial that uses an old version of ml5.js.
     -   More specifically, some sketches written for older versions of ml5.js may use `ml5@latest` in the `<script>` tag. This tag automatically loads the latest version of ml5.js, which worked fine before ml5.js 1.0 was released, but [no longer work](https://github.com/ml5js/ml5-next-gen/issues/167) because these sketches are not compatible with ml5.js 1.0.
--   In these instances, use the following `<script>` tag in the index.html file of your p5.js project (or specify the exact version you need):
+-   In these instances, use the following `<script>` tag in the index.html file of your project (or specify the exact version you need):
 
 ```javascript
 <script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
