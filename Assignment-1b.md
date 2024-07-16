@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [post title](post URL)
 - Demi - [my homework 1b](https://wp.nyu.edu/tischschoolofthearts-machinelearningdemi/2024/07/15/assignment-1b/)
 - Nora - [my homework 1b](https://github.com/Norahoo/ML-art-github-24/blob/main/blog2)
+- Graham - [my homework 1b](https://aninaninnannin.wordpress.com/2024/07/10/blog-intro/)
