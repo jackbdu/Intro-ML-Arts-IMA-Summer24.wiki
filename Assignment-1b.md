@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 1b materials](../tree/main/01-ml5).
-2. Complete the [assignment as described on the Session 1b page](../tree/main/01-ml5#assignment-1b) and post a link to your work below. (**_Due before next class_**)
+1. Review [Session 1b materials](../tree/main/01-image-classification).
+2. Complete the [assignment as described on the Session 1b page](../tree/main/01-image-classification#assignment-1b) and post a link to your work below. (**_Due before next class_**)
 
 ### Post your work
 
