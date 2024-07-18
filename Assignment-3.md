@@ -1,7 +1,7 @@
 ## Instructions
 
-1. Review [Session 3 materials](../tree/main/03-ml-models).
-2. Complete the [assignment as described on the Session 3 page](../tree/main/03-ml-models#assignment-3) and post a link to your work below. (**_Due before next class_**)
+1. Review [Session 3 materials](../tree/main/03-body-models).
+2. Complete the [assignment as described on the Session 3 page](../tree/main/03-body-models#assignment-3) and post a link to your work below. (**_Due before next class_**)
 
 ### Post your work
 
