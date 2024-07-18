@@ -8,3 +8,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://www.nyu.edu/servicelink/KB0012245) and use any name or alias below as you see fit.
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
+- Graham - [assignment 2](https://aninaninnannin.wordpress.com/2024/07/19/assignment-2a/), [soundclassifier](https://editor.p5js.org/mikaazuky/sketches/AuXHExzIT)
