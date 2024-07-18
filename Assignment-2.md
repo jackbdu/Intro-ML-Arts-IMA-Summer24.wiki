@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 - Graham - [assignment 2](https://aninaninnannin.wordpress.com/2024/07/19/assignment-2a/), [soundclassifier](https://editor.p5js.org/mikaazuky/sketches/AuXHExzIT)
 - Demi - [assignment 2](https://wp.nyu.edu/tischschoolofthearts-machinelearningdemi/2024/07/18/assignment-2/), [soundclassifier](https://editor.p5js.org/Demiz/full/Hx009kZA_)
+- Anika - [assignment 2](https://medium.com/@anikabajpai/assignment-2-e7caf442eb69), [teachable machine](https://editor.p5js.org/anika126/sketches/rY4Xva3Kc)
