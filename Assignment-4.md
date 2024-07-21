@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 4 materials](../tree/main/04-face-and-hand-models).
-2. Complete the [assignment as described on the Session 3 page](../tree/main/04-face-and-hand-models#assignment-4) and post a link to your work below. (**_Due before next class_**)
+2. Complete the [assignment as described on the Session 4 page](../tree/main/04-face-and-hand-models#assignment-4) and post a link to your work below. (**_Due before next class_**)
 
 ### Post your work
 
