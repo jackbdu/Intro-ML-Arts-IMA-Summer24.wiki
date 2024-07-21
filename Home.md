@@ -4,6 +4,12 @@
 * [Assignment 1b](Assignment-1b)
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
+* [Assignment 4](Assignment-4)
+* [Assignment 5](Assignment-5)
+* Assignment 6
+* Assignment 7
+* [Final Proposals](Final-Proposals)
+* [Final Presentations](Final-Presentations)
 
 ## Resources
 
