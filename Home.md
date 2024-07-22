@@ -15,4 +15,5 @@
 
 - [ml5.js Resources](ml5.js-Resources)
 - [Video Resources](Video-Resources)
+- [Neural Networks History](Neural-Networks-History)
 - [Documentation Blog Resources](Documentation-Blog-Resources)
