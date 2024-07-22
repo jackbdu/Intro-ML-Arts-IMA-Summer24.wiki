@@ -13,5 +13,6 @@
 
 ## Resources
 
-- [Documentation Blog Resources](Documentation-Blog-Resources)
 - [ml5.js Resources](ml5.js-Resources)
+- [Video Resources](Video-Resources)
+- [Documentation Blog Resources](Documentation-Blog-Resources)
