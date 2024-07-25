@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 - Demi - [Assignment 4](https://interactivemediaart3.wordpress.com/2024/07/25/assignment-4/), [hands](https://editor.p5js.org/Demiz/sketches/oW6c7oV9m)
+- Nora - [Coloring photos](https://medium.com/@rh3645/7-25-creative-machine-learning-research-ef5b7b8b1c2a), [p5 hands](https://editor.p5js.org/NoraHe/sketches/_fqVVq7Ia)
