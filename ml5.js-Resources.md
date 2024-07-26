@@ -14,7 +14,7 @@
 -   When would I need to use an old version of ml5.js?
     -   If you would like to use a particular model, such as FeatureExtractor or StyleTransfer, which is currently only supported in older versions of ml5.js.
     -   If you encounter a code example or tutorial that uses an old version of ml5.js.
-    -   More specifically, some sketches written for older versions of ml5.js may use `ml5@latest` in the `<script>` tag. This tag automatically loads the latest version of ml5.js, which worked fine before ml5.js 1.0 was released, but [no longer work](https://github.com/ml5js/ml5-next-gen/issues/167) because these sketches are not compatible with ml5.js 1.0.
+    -   More specifically, some sketches written for older versions of ml5.js may use `ml5@latest` in the `<script>` tag. This tag automatically loads the latest version of ml5.js, which worked fine before ml5.js 1.0 was released, but [no longer work](https://docs.ml5js.org/#/welcome/faq?id=what-happened-to-older-ml5js-releases) because these sketches are not compatible with ml5.js 1.0.
 -   In these instances, use the following `<script>` tag in the index.html file of your project (or specify the exact version you need):
 
 ```javascript
