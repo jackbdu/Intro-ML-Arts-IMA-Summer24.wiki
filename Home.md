@@ -14,6 +14,6 @@
 ## Resources
 
 - [ml5.js Resources](ml5.js-Resources)
-- [Video Resources](Video-Resources)
+- [Tutorials and References](Tutorials-and-References)
 - [Neural Networks History](Neural-Networks-History)
 - [Documentation Blog Resources](Documentation-Blog-Resources)
