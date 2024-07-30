@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Graham - [assignment5](https://aninaninnannin.wordpress.com/2024/07/31/assignment5/), [snake game](https://editor.p5js.org/mikaazuky/sketches/PSxsebu08)
 - Nora - [blog5](https://medium.com/@rh3645/neural-network-training-9f86228b1d1f), [improved gesture classification](https://editor.p5js.org/NoraHe/sketches/w5ziIWsci)
 - Anika - [Assignment 5](https://medium.com/@anikabajpai/assignment-5-6bcba517fec6), [p5 sketch](https://editor.p5js.org/anika126/full/leeDAr3Hn)
+- Demi - [Assignment 5](https://interactivemediaart3.wordpress.com/2024/07/30/assignment-5/), [trainData](https://editor.p5js.org/Demiz/sketches/BLK76vsVd)
