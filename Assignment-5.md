@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 - Graham - [assignment5](https://aninaninnannin.wordpress.com/2024/07/31/assignment5/), [snake game](https://editor.p5js.org/mikaazuky/sketches/PSxsebu08)
+- Nora - [blog5](https://medium.com/@rh3645/neural-network-training-9f86228b1d1f), [improved gesture classification](https://editor.p5js.org/NoraHe/sketches/w5ziIWsci)
