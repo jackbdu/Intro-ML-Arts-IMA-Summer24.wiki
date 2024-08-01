@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch url)
 - Demi - [Assignment 6](https://interactivemediaart3.wordpress.com/2024/08/01/assignment-6/)
+- Graham - [assignment 6](https://aninaninnannin.wordpress.com/2024/08/02/assignment-6/)
