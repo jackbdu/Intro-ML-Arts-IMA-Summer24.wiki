@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 7 materials](../tree/main/07-text-and-image-generation).
-2. Complete the [assignment as described on the Session 5 page](../tree/main/07-text-and-image-generation#assignment-7) and post a link to your work below. (**_Due before next class_**)
+2. Complete the [assignment as described on the Session 7 page](../tree/main/07-text-and-image-generation#assignment-7) and post a link to your work below. (**_Due before next class_**)
 
 ### Post your work
 
