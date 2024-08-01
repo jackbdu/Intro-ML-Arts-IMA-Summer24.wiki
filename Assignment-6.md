@@ -1,7 +1,7 @@
 ## Instructions
 
 1. Review [Session 6 materials](../tree/main/06-convolutional-neural-network).
-2. Complete the [assignment as described on the Session 5 page](../tree/main/06-convolutional-neural-network#assignment-6) and post a link to your work below. (**_Due before next class_**)
+2. Complete the [assignment as described on the Session 6 page](../tree/main/06-convolutional-neural-network#assignment-6) and post a link to your work below. (**_Due before next class_**)
 
 ### Post your work
 
