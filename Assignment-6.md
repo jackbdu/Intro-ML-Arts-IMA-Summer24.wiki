@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Demi - [Assignment 6](https://interactivemediaart3.wordpress.com/2024/08/01/assignment-6/)
 - Graham - [assignment 6](https://aninaninnannin.wordpress.com/2024/08/02/assignment-6/)
 - Nora - [Blog 6](https://medium.com/@rh3645/blog6-0076730d4627)
+- Anika - [Assignment 6](https://medium.com/@anikabajpai/assignment-6-3c6ab986463f)
