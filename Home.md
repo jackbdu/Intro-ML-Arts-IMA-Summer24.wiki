@@ -8,6 +8,9 @@
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
 * [Assignment 7](Assignment-7)
+
+## Final
+
 * [Final Proposals](Final-Proposals)
 * [Final Presentations](Final-Presentations)
 
