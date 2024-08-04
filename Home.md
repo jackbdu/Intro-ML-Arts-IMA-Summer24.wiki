@@ -20,4 +20,5 @@
 - [Tutorials and References](Tutorials-and-References)
 - [Datasets](Datasets)
 - [Neural Networks History](Neural-Networks-History)
+- [Image Generation Resources](Image-Generation-Resources)
 - [Documentation Blog Resources](Documentation-Blog-Resources)
