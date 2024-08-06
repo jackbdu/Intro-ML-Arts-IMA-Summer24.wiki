@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 - Name - [blog post title](blog post url)
 - Graham - [assignment7](https://aninaninnannin.wordpress.com/2024/08/07/assignment-7/)
 - Demi - [Assignment 7](https://interactivemediaart3.wordpress.com/2024/08/06/assignment-7/)
+- Nora - [blog7](https://medium.com/@rh3645/blog7-b12ca53af86d)
