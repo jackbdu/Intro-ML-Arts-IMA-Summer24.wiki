@@ -8,3 +8,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://www.nyu.edu/servicelink/KB0012245) and use any name or alias below as you see fit.
 
 - Name - [blog post title](blog post url)
+- Graham - [assignment7](https://aninaninnannin.wordpress.com/2024/08/07/assignment-7/)
