@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 
 - Name - [blog post title](blog post url), [slides title](slides url)
 - Graham - [handpose music control panel](https://docs.google.com/presentation/d/1UsF3a7WmlUPvSvN7G5O2gEzffwZIujLk4Pyf7QPT0N4/edit?usp=sharing_)
+- Demi - [Final Proposal](https://docs.google.com/presentation/d/1mLZEI_4xQoVIhR44oAsW6kYVZEZJ4X82DABBqdy4Sxw/edit?usp=sharing)
