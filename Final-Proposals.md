@@ -8,3 +8,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://www.nyu.edu/servicelink/KB0012245) and use any name or alias below as you see fit.
 
 - Name - [blog post title](blog post url), [slides title](slides url)
+- Graham - [handpose music control panel](https://docs.google.com/presentation/d/1UsF3a7WmlUPvSvN7G5O2gEzffwZIujLk4Pyf7QPT0N4/edit?usp=sharing_
