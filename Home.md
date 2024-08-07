@@ -17,7 +17,7 @@
 ## Resources
 
 - [ml5.js Resources](ml5.js-Resources)
-- [Local Development and Hosting](Local-Development-and-Hosting)
+- [Local Development and Hosting Resources](Local-Development-and-Hosting-Resources)
 - [Tutorials and References](Tutorials-and-References)
 - [Datasets](Datasets)
 - [Neural Networks History](Neural-Networks-History)
