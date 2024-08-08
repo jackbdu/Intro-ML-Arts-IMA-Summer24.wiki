@@ -1,6 +1,9 @@
 ## p5.js review
 * [Code! Programming with p5.js playlist](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
+## p5.js Sound
+[p5.js Sound Library Reference](https://archive.p5js.org/reference/#/libraries/p5.sound)
+
 ## `map()` and `lerp()`
 * [map() video tutorial](https://youtu.be/nicMAoW6u1g)
 * [lerp() video tutorial](https://youtu.be/8uLVnM36XUc)
