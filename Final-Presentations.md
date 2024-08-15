@@ -6,3 +6,4 @@
 
 - Name - [documentation title](documentation url)
 - Graham - [handpose music console](https://aninaninnannin.wordpress.com/2024/08/16/final-project-documentation-graham/)
+- Demi - [Angel's Harp](https://interactivemediaart3.wordpress.com/2024/08/15/final-documentation/)
