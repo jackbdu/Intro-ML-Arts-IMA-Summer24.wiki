@@ -8,3 +8,4 @@
 - Graham - [handpose music console](https://aninaninnannin.wordpress.com/2024/08/16/final-project-documentation-graham/)
 - Demi - [Angel's Harp](https://interactivemediaart3.wordpress.com/2024/08/15/final-documentation/)
 - Nora - [Greed, Aversion, Delusion](https://medium.com/@rh3645/final-documentation-316b53173662)
+- Anika - [All eyes on me](https://medium.com/@anikabajpai/all-eyes-on-me-final-project-documentation-c02bb61e3700)
